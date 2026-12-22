@@ -6,6 +6,10 @@ A fillable Community Lifelines situation report that runs from a single HTML fil
 
 **Download it:** save `index.html` from this repository and open it in Chrome or Edge.
 
+## Quick start
+
+![Quick start guide: getting started, filling in a lifeline, exporting, shift change and one-time setup](SitRep_Quick_Start.png)
+
 ## What it does
 
 - Simple layout: a one-page report with key figures, general situation, all eight lifelines, key concerns and weather outlook.
